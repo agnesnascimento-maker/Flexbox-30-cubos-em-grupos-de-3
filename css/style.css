@@ -1,3 +1,30 @@
+/*
+1. justify-content (Alinhamento no Eixo Principal)
+   - flex-start: Alinha os itens ao início (esquerda por padrão)
+   - center: Centraliza os itens horizontalmente
+   - flex-end: Alinha os itens ao final (direita por padrão)
+   - space-between: Espaço igual entre os itens (primeiro no início, último no fim)
+   - space-around: Espaço igual ao redor de cada item (espaço nas pontas é metade do meio)
+   - space-evenly: Espaço exatamente igual entre todos os itens e as bordas
+*/
+
+/*
+2. align-items (Alinhamento no Eixo Transversal)
+   - flex-start: Alinha os itens no topo (início)
+   - center: Centraliza os itens verticalmente
+   - flex-end: Alinha os itens na parte inferior (fim)
+   - stretch: Estica os itens para ocupar toda a altura do container (padrão)
+   - baseline: Alinha os itens com base na linha base do texto interno
+*/
+
+/*
+3. flex-direction (Direção do Eixo Principal)
+   - row: Itens em linha, da esquerda para a direita (padrão)
+   - row-reverse: Itens em linha, da direita para a esquerda
+   - column: Itens em coluna, de cima para baixo
+   - column-reverse: Itens em coluna, de baixo para cima
+*/
+
 body {
   background-color: #3B290A;
   color: white;
@@ -8,8 +35,6 @@ body {
   flex-direction: column;
 }
 
-
-/* (Container das linhas) */
 .container {
   display: flex;
   flex-direction: row;
@@ -17,7 +42,6 @@ body {
   margin-bottom: 10px;
 }
 
-/* (Estilo das caixas) */
 .cubo {
   width: 50px;
   height: 50px;
@@ -87,7 +111,6 @@ body {
   margin: 0 5px;
 }
 
-/* (rodapé)*/
 footer {
   margin-top: 30px;
   text-align: center;
