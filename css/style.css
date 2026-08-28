@@ -9,7 +9,7 @@ body {
 }
 
 
-/* Container das linhas */
+/* (Container das linhas) */
 .container {
   display: flex;
   flex-direction: row;
@@ -17,7 +17,7 @@ body {
   margin-bottom: 10px;
 }
 
-/* Estilo das caixas */
+/* (Estilo das caixas) */
 .cubo {
   width: 50px;
   height: 50px;
@@ -30,7 +30,7 @@ body {
   font-weight: bold;
 }
 
-/* Alinhamento de cada linha */
+/* (Alinhamento de cada linha) */
 
 .linha1 {
   justify-content: flex-start;
@@ -87,7 +87,7 @@ body {
   margin: 0 5px;
 }
 
-/* rodapé */
+/* (rodapé)*/
 footer {
   margin-top: 30px;
   text-align: center;
