@@ -1,0 +1,95 @@
+body {
+  background-color: #3B290A;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* Container das linhas */
+.container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+/* Estilo das caixas */
+.cubo {
+  width: 50px;
+  height: 50px;
+  background-color: #9C3F14;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+}
+
+/* Alinhamento de cada linha */
+
+.linha1 {
+  justify-content: flex-start;
+}
+.linha1 .cubo {
+  margin-right: 10px;
+}
+
+.linha2 {
+  justify-content: center;
+}
+.linha2 .cubo {
+  margin: 0 5px;
+}
+
+.linha3 {
+  justify-content: flex-end;
+}
+.linha3 .cubo {
+  margin-left: 10px;
+}
+
+.linha4 {
+  justify-content: space-between;
+}
+
+.linha5 {
+  justify-content: space-around;
+}
+
+.linha6 {
+  justify-content: space-evenly;
+}
+
+.linha7 {
+  justify-content: center;
+}
+.linha7 .cubo {
+  margin: 0 5px;
+}
+
+.linha8 {
+  justify-content: space-between;
+}
+
+.linha9 {
+  justify-content: space-around;
+}
+
+.linha10 {
+  justify-content: center;
+}
+.linha10 .cubo {
+  margin: 0 5px;
+}
+
+/* rodapé */
+footer {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 14px;
+}
